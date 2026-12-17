@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOODUP - Pizza, Fast Food & Cafe</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="saveorders" style="display:none;"></div>
+
+<!-- TOP NAV -->
+<div class="top-nav">
+  <div class="logo">🍴 FOOD<span>UP</span></div>
+  <div class="top-links">
+    <a href="#" class="active">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#deals">Deals</a>
+    <a href="#order">About</a>
+    <a href="#order">Contact</a>
+  </div>
+  <a href="#order" class="top-order">💬 Order Now</a>
+</div>
+
+<!-- HERO SECTION -->
+<section class="foodup-main-hero" id="home">
+  <div class="foodup-main-content">
+    <span class="foodup-welcome">WELCOME TO FOODUP</span>
+    <h1>Delicious Food, <span>Happy Moments!</span></h1>
+    <p>Enjoy fresh pizza, juicy burgers, crispy fries and refreshing drinks. Great taste delivered right to your doorstep in Layyah.</p>
+
+    <div class="foodup-features">
+      <span>🍔 Fresh Burgers</span>
+      <span>🍕 Hot Pizza</span>
+      <span>🥤 Cold Drinks</span>
+    </div>
+
+    <div class="foodup-main-buttons">
+      <a href="#menu" class="foodup-order-button">Order Your Food →</a>
+      <a href="#deals" class="foodup-deals-button">Explore Deals</a>
+    </div>
+
+    <div class="foodup-location">📍 Layyah, Punjab <span>•</span> 🕒 12 PM – 12 AM</div>
+  </div>
+
+  <div class="foodup-food-gallery">
+    <div class="foodup-food-photo foodup-photo-large">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Fresh juicy burger">
+      <span>Juicy Burgers</span>
+    </div>
+
+    <div class="foodup-food-photo">
+      <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85" alt="Crispy french fries">
+      <span>Crispy Fries</span>
+    </div>
+
+    <div class="foodup-food-photo">
+      <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=85" alt="Refreshing cold drink">
+      <span>Refreshing Drinks</span>
+    </div>
+
+    <div class="foodup-food-photo">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=85" alt="Delicious pizza">
+      <span>Fresh Pizza</span>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORY STRIP -->
+<div class="cat-strip">
+  <span>🍕 Pizzas</span>
+  <span>🍔 Burgers</span>
+  <span>🍗 Wings</span>
+  <span>🌯 Wraps</span>
+  <span>🧀 Rolls</span>
+  <span>🍟 Fries</span>
+  <span>🍝 Pasta</span>
+  <span>🥪 Sandwich</span>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="nav"></nav>
+
+<!-- MAIN CONTENT -->
+<main class="container">
+
+    <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="🔍 Search pizza, zinger, wings, wraps, or deals..." oninput="handleSearch()">
+        <button type="button" class="btn-clear-search" onclick="clearSearch()">Clear</button>
+    </div>
+
+    <section id="menu"></section>
+
+    <!-- BIG DEALS -->
+    <section id="deals" class="deals-section">
+      <div class="deals-header">
+        <span class="deals-tag">LIMITED TIME COMBOS</span>
+        <h2>🔥 MEGA BIG DEALS 🔥</h2>
+      </div>
+
+      <div id="dealsBox">
+
+        <div class="deal-card">
+          <div class="deal-badge-row"><span class="deal-cat-pill">Pizza</span></div>
+          <h3>Big Deal 1 - Pizza Feast</h3>
+          <ul class="deal-items-list">
+            <li>1 Large Pizza (13 inch)</li>
+            <li>4 Soft Drinks</li>
+            <li>4 Garlic Bread</li>
+          </ul>
+          <div class="deal-footer">
+            <span class="new-price">Rs 2735</span>
+            <button type="button" data-deal="0">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-badge-row"><span class="deal-cat-pill">Special</span></div>
+          <h3>Big Deal 2 - Family Combo</h3>
+          <ul class="deal-items-list">
+            <li>2 Zinger Burgers</li>
+            <li>1 Large Pizza</li>
+            <li>1 Loaded Fries</li>
+            <li>4 Soft Drinks</li>
+          </ul>
+          <div class="deal-footer">
+            <span class="new-price">Rs 3590</span>
+            <button type="button" data-deal="1">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-badge-row"><span class="deal-cat-pill">Fast</span></div>
+          <h3>Big Deal 3 - Student Deal</h3>
+          <ul class="deal-items-list">
+            <li>2 Chicken Shawarma</li>
+            <li>2 Crispy Wings</li>
+            <li>2 Soft Drinks</li>
+          </ul>
+          <div class="deal-footer">
+            <span class="new-price">Rs 1599</span>
+            <button type="button" data-deal="2">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-badge-row"><span class="deal-cat-pill">Pizza</span></div>
+          <h3>Big Deal 4 - Pizza Party</h3>
+          <ul class="deal-items-list">
+            <li>2 Medium Pizza</li>
+            <li>1 Garlic Bread</li>
+            <li>6 Soft Drinks</li>
+          </ul>
+          <div class="deal-footer">
+            <span class="new-price">Rs 3350</span>
+            <button type="button" data-deal="3">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-badge-row"><span class="deal-cat-pill">Fast</span></div>
+          <h3>Big Deal 5 - Wings Blast</h3>
+          <ul class="deal-items-list">
+            <li>12 Crispy Wings</li>
+            <li>2 Loaded Fries</li>
+            <li>4 Soft Drinks</li>
+          </ul>
+          <div class="deal-footer">
+            <span class="new-price">Rs 2450</span>
+            <button type="button" data-deal="4">Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="deal-card">
+          <div class="deal-badge-row"><span class="deal-cat-pill">Special</span></div>
+          <h3>Big Deal 6 - Full Family</h3>
+          <ul class="deal-items-list">
+            <li>1 Family Pizza</li>
+            <li>4 Zinger Burgers</li>
+            <li>2 Shawarma</li>
+            <li>6 Drinks</li>
+          </ul>
+          <div class="deal-footer">
+            <span class="new-price">Rs 5080</span>
+            <button type="button" data-deal="5">Add to Cart</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ORDER SECTION -->
+    <section id="order">
+        <h2>🛒 Your Order Summary</h2>
+
+        <div id="list">
+          <p class="empty">Cart is empty. Add items from the menu above.</p>
+        </div>
+
+        <div class="total" id="total"></div>
+
+        <form id="orderForm" onsubmit="return false;">
+
+            <label for="nm">Full Name</label>
+            <input id="nm" type="text" placeholder="Your name" required>
+
+            <label for="mb">Mobile Number</label>
+            <input id="mb" type="tel" placeholder="03001234567" required>
+
+            <label for="em">Gmail Address</label>
+            <input id="em" type="email" placeholder="example@gmail.com" required>
+
+            <label for="ad">Delivery Address</label>
+            <textarea id="ad" rows="3" placeholder="House no, street, area, Layyah" required></textarea>
+
+            <div class="err" id="err"></div>
+
+            <!-- ORDER BUTTONS -->
+            <div class="order-actions">
+                <button type="button" class="btn-site" onclick="placeWebsiteOrder()">
+                  🛒 Place Order on Website
+                </button>
+
+                <button type="button" class="btn-wa" onclick="sendWhatsAppOrder()">
+                  💬 Send Order on WhatsApp
+                </button>
+            </div>
+
+        </form>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="contact">
+    <h2>📞 FOODUP - Call / WhatsApp To Order 📞</h2>
+    <p><a href="https://wa.me/923006764618" target="_blank">0300-6764618</a></p>
+    <p>Address: Layyah, Punjab &nbsp;|&nbsp; Timing: 12 PM - 12 AM &nbsp;|&nbsp; Home Delivery Available</p>
+    <p class="copy">© 2026 FOODUP</p>
+</footer>
+
+<!-- CART BAR -->
+<div id="bar">
+  <span id="barTxt">Cart is empty</span>
+  <button type="button" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">
+    View Order
+  </button>
+</div>
+
+<div id="toast">Added to cart ✓</div>
+
+<!-- RECEIPT MODAL -->
+<div id="receiptModal" class="modal-backdrop" onclick="if(event.target===this) closeReceipt()">
+    <div class="modal-box">
+
+        <div class="modal-head">
+          <h3>🧾 FOODUP Order Receipt</h3>
+          <button type="button" class="close-x" onclick="closeReceipt()">✕</button>
+        </div>
+
+        <div id="receiptBody"></div>
+
+        <div class="modal-actions">
+          <button type="button" onclick="window.print()">🖨️ Print</button>
+          <button type="button" class="btn-dark-sm" onclick="closeReceipt()">Done</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

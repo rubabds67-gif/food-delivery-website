@@ -1,0 +1,2138 @@
+:root {
+    --orange: #FF6B00;
+    --yellow: #FFC107;
+    --black: #111111;
+    --dark-card: #1C1C1E;
+    --white: #FFFFFF;
+    --background: #F8F9FA;
+    --text-main: #1E1E24;
+    --gray: #666666;
+    --whatsapp: #25D366;
+    --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text-main);
+    text-align: center;
+    padding-bottom: 95px;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+top {
+    background: #111111;
+    padding: 0;
+    border-bottom: 5px solid #FF6B00;
+    overflow: hidden;
+}
+
+.hero-split {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 45px 25px;
+}
+
+/* LEFT */
+.hero-left {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255,107,0,0.15);
+    color: #FFB066;
+    border: 1px solid rgba(255,107,0,0.5);
+    padding: 7px 16px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+.hero-left h1 {
+    color: #FFFFFF !important;
+    font-size: 76px !important;
+    font-weight: 900;
+    letter-spacing: 3px;
+    line-height: 1;
+}
+
+.hero-left h1 span {
+    color: #FF6B00 !important;
+}
+
+.hero-left .hero-tagline {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 22px;
+    background: #FF6B00 !important;
+    color: #FFFFFF !important;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.hero-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.hero-pills span {
+    background: rgba(255,255,255,0.10);
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.20);
+    padding: 7px 14px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 22px;
+    background: #FFFFFF;
+    color: #111111;
+    padding: 13px 26px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+/* RIGHT - 4 PICS */
+.hero-right {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    position: relative;
+}
+
+.hero-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 3px solid rgba(255,255,255,0.15);
+}
+
+.img1 { transform: rotate(-2deg); }
+.img2 { transform: rotate(2deg); }
+.img3 { transform: rotate(2deg); }
+.img4 { transform: rotate(-2deg); }
+
+.hero-float {
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #FF6B00;
+    color: #fff;
+    padding: 9px 18px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 13px;
+    white-space: nowrap;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* MOBILE ME - UPAR NEECHE HO JAYEGA */
+@media (max-width: 750px) {
+    .hero-split { flex-direction: column; text-align: center; padding: 30px 15px; }
+    .hero-left { text-align: center; }
+    .hero-left h1 { font-size: 52px !important; }
+    .hero-pills { justify-content: center; }
+    .hero-right { width: 100%; }
+    .hero-img { height: 140px;}
+}
+
+/* ===== NAV ===== */
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #ffffff;
+    padding: 12px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.09);
+    border-bottom: 3px solid var(--orange);
+}
+
+.nav a {
+    text-decoration: none;
+    background: #F1F3F5;
+    color: var(--black);
+    padding: 9px 15px;
+    border-radius: 25px;
+    font-size: 13.5px;
+    font-weight: 700;
+}
+
+.nav a:hover {
+    background: var(--black);
+    color: var(--orange);
+}
+
+/* ===== SEARCH ===== */
+
+.search-wrap {
+    display: flex;
+    gap: 10px;
+    max-width: 640px;
+    margin: 26px auto 6px;
+}
+
+.search-wrap input {
+    flex: 1;
+}
+
+.btn-clear-search {
+    background: var(--black);
+    color: var(--orange);
+    padding: 0 20px;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+
+/* ===== HEADINGS ===== */
+
+h2 {
+    display: inline-block;
+    color: var(--black);
+    font-size: 28px;
+    font-weight: 800;
+    margin: 40px 10px 20px;
+    padding-bottom: 7px;
+    border-bottom: 4px solid var(--orange);
+}
+
+/* ===== MENU - PICS UNTOUCHED ===== */
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 18px;
+    padding: 10px 0;
+}
+
+.card {
+    width: 255px;
+    padding: 14px;
+    background: var(--white);
+    border: 1px solid #EAECEF;
+    border-top: 5px solid var(--orange);
+    border-radius: 16px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-md);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 175px;
+    object-fit: cover;
+    border-radius: 11px;
+    background: #FFF3C4;
+}
+
+.card h3 {
+    color: var(--black);
+    font-size: 16.5px;
+    font-weight: 700;
+    margin: 13px 0 6px;
+    min-height: 40px;
+}
+
+.price {
+    color: var(--black);
+    font-size: 19px;
+    font-weight: 900;
+    margin: 10px 0 12px;
+}
+
+/* ===== BUTTONS ===== */
+
+button {
+    background: var(--orange);
+    color: var(--white);
+    border: none;
+    padding: 11px 18px;
+    border-radius: 10px;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: var(--black);
+    color: var(--orange);
+}
+
+/* ===== DEALS ===== */
+
+.deals-section {
+    background: #141416;
+    border-radius: 24px;
+    padding: 38px 20px;
+    margin: 48px 0;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.2);
+    border: 2px solid rgba(255, 107, 0, 0.35);
+}
+
+.deals-tag {
+    background: #E63946;
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    padding: 5px 14px;
+    border-radius: 50px;
+}
+
+.deals-section h2 {
+    color: var(--white);
+    margin: 12px 0 6px;
+    font-size: 31px;
+    border: none;
+}
+
+.deals-sub {
+    color: #C4C7CE;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.deal-timer {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 107, 0, 0.45);
+    padding: 8px 18px;
+    border-radius: 50px;
+    color: var(--white);
+    font-size: 13.5px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.timer-boxes span {
+    background: var(--orange);
+    color: var(--white);
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 6px;
+    margin: 0 2px;
+}
+
+.deal-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.deal-tab {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--white);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    padding: 9px 16px;
+    border-radius: 50px;
+    font-size: 13px;
+}
+
+.deal-tab:hover,
+.deal-tab.active {
+    background: var(--orange);
+    color: var(--white);
+    border-color: var(--orange);
+}
+
+.deals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+}
+
+.deal-card {
+    background: var(--dark-card);
+    border: 1px solid rgba(255, 107, 0, 0.3);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.deal-card h3 {
+    color: var(--white);
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.deal-items-list {
+    list-style: none;
+    margin-bottom: 16px;
+}
+
+.deal-items-list li {
+    color: #D6D8DE;
+    font-size: 13px;
+    padding: 3px 0;
+    display: flex;
+    gap: 8px;
+}
+
+.deal-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.old-price {
+    color: #9A9FA6;
+    font-size: 12.5px;
+    text-decoration: line-through;
+}
+
+.new-price {
+    color: var(--orange);
+    font-size: 21px;
+    font-weight: 900;
+}
+
+/* ===== ORDER SECTION - UNTOUCHED, SIRF COLOR MATCH KIYA ===== */
+
+#order {
+    max-width: 580px;
+    margin: 40px auto;
+    padding: 25px;
+    background: var(--white);
+    border: 2px solid #EAECEF;
+    border-top: 6px solid var(--orange);
+    border-radius: 20px;
+    text-align: left;
+    box-shadow: var(--shadow-md);
+}
+
+#order h2 {
+    display: block;
+    text-align: center;
+    border: none;
+    margin: 0 0 18px;
+    font-size: 25px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.qty button {
+    background: var(--black);
+    color: var(--orange);
+    padding: 5px 12px;
+}
+
+.qty b {
+    min-width: 24px;
+    text-align: center;
+}
+
+.total {
+    color: var(--black);
+    font-size: 21px;
+    font-weight: 900;
+    text-align: right;
+    margin: 18px 0;
+}
+
+.empty {
+    text-align: center;
+    color: var(--gray);
+    padding: 15px;
+}
+
+label {
+    display: block;
+    margin: 13px 0 6px;
+    font-weight: 700;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #CED4DA;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: var(--white);
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--orange);
+    box-shadow: 0 0 0 4px rgba(255, 107, 0, 0.2);
+}
+
+.err {
+    color: #c0392b;
+    font-size: 13.5px;
+    font-weight: 600;
+    min-height: 18px;
+    margin: 8px 0;
+}
+
+.order-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.btn-site {
+    flex: 1;
+    background: var(--orange);
+    color: var(--white);
+    padding: 14px;
+    font-size: 15px;
+}
+
+.btn-wa {
+    flex: 1;
+    background: var(--whatsapp);
+    color: var(--white);
+    padding: 14px;
+    font-size: 15px;
+}
+
+.btn-wa:hover {
+    background: #1EBE5D;
+    color: var(--white);
+}
+
+/* ===== MODAL / FOOTER / CART / TOAST ===== */
+
+.modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.72);
+    z-index: 400;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.modal-backdrop.open {
+    display: flex;
+}
+
+.modal-box {
+    background: var(--white);
+    color: var(--text-main);
+    width: 100%;
+    max-width: 460px;
+    border-radius: 18px;
+    padding: 22px;
+    text-align: left;
+}
+
+.modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--orange);
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+}
+
+close-x {
+    background: #eee;
+    color: #111;
+    padding: 6px 12px;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+    justify-content: flex-end;
+}
+
+.btn-dark-sm {
+    background: var(--black);
+    color: var(--orange);
+}
+
+.contact {
+    background: var(--black);
+    color: var(--white);
+    padding: 34px 15px;
+    margin-top: 40px;
+    border-top: 6px solid var(--orange);
+}
+
+.contact h2 {
+    color: var(--white);
+    border: none;
+    margin: 0 0 12px;
+}
+
+.contact a {
+    color: var(--orange);
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact p {
+    line-height: 1.8;
+    margin: 8px 0;
+}
+
+#bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 200;
+    background: var(--black);
+    color: var(--white);
+    padding: 13px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 4px solid var(--orange);
+}
+
+#toast {
+    position: fixed;
+    left: 50%;
+    bottom: 85px;
+    transform: translateX(-50%);
+    background: var(--orange);
+    color: var(--white);
+    font-weight: bold;
+    padding: 11px 20px;
+    border-radius: 25px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+    z-index: 300;
+}
+
+#toast.on {
+    opacity: 1;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 650px) {
+    .top h1 { font-size: 42px; }
+    .header-inner { justify-content: center; text-align: center; }
+    .header-contact { align-items: center; }
+    .card { width: calc(50% - 10px); padding: 10px; }
+    .card img { height: 130px; }
+    .card h3 { font-size: 14px; }
+    .order-actions { flex-direction: column; }
+}
+
+@media (max-width: 360px) {
+    .card { width: 95%; }
+}
+.top {
+    background: #111111 !important;
+    background-image: none !important;
+    padding: 45px 25px !important;
+    border-bottom: 5px solid #FF6B00 !important;
+}
+
+.hero-split {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 20px !important;
+}
+
+.hero-left {
+    flex: 1 !important;
+    text-align: left !important;
+}
+
+.hero-left h1 {
+    color: #FFFFFF !important;
+    font-size: 76px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+}
+hero-left h1 span {
+    color: #FF6B00 !important;
+}
+
+.hero-badge {
+    background: rgba(255,107,0,0.20) !important;
+    color: #FFB066 !important;
+    border: 1px solid #FF6B00 !important;
+    padding: 7px 16px !important;
+    border-radius: 50px !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    display: inline-block !important;
+}
+
+.hero-left .hero-tagline {
+    background: #FF6B00 !important;
+    color: #FFFFFF !important;
+    padding: 10px 22px !important;
+    border-radius: 50px !important;
+    display: inline-block !important;
+    margin-top: 14px !important;
+}
+.hero-pills span {
+    background: rgba(255,255,255,0.12) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(255,255,255,0.25) !important;
+    padding: 7px 14px !important;
+    border-radius: 50px !important;
+}
+
+.hero-btn {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    padding: 13px 26px !important;
+    border-radius: 50px !important;
+    display: inline-block !important;
+    margin-top: 22px !important;
+    font-weight: 800 !important;
+    text-decoration: none !important;
+}
+
+.hero-right {
+    flex: 1 !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12px !important;
+}
+
+.hero-img {
+    width: 100% !important;
+    height: 170px !important;
+    object-fit: cover !important;
+    
+border-radius: 18px !important;
+}
+
+/* ===== FINAL FIX - BACKGROUND BLACK KARO ===== */
+
+.top {
+    background: #111111 !important;
+    background-image: none !important;
+    padding: 45px 25px !important;
+    border-bottom: 5px solid #FF6B00 !important;
+}
+
+.hero-split {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 20px !important;
+}
+
+.hero-left {
+    flex: 1 !important;
+    text-align: left !important;
+}
+
+.hero-left h1 {
+    color: #FFFFFF !important;
+    font-size: 76px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+}
+
+.hero-left h1 span {
+    color: #FF6B00 !important;
+}
+
+.hero-badge {
+    background: rgba(255,107,0,0.20) !important;
+    color: #FFB066 !important;
+    border: 1px solid #FF6B00 !important;
+    padding: 7px 16px !important;
+    border-radius: 50px !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    display: inline-block !important;
+}
+
+.hero-left .hero-tagline {
+    background: #FF6B00 !important;
+    color: #FFFFFF !important;
+    padding: 10px 22px !important;
+    border-radius: 50px !important;
+    display: inline-block !important;
+    margin-top: 14px !important;
+}
+
+.hero-pills span {
+    background: rgba(255,255,255,0.12) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(255,255,255,0.25) !important;
+    padding: 7px 14px !important;
+    border-radius: 50px !important;
+}
+
+.hero-btn {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    padding: 13px 26px !important;
+    border-radius: 50px !important;
+    display: inline-block !important;
+    margin-top: 22px !important;
+    font-weight: 800 !important;
+    text-decoration: none !important;
+}
+
+.hero-right {
+    flex: 1 !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 12px !important;
+}
+
+.hero-img {
+    width: 100% !important;
+    height: 170px !important;
+    object-fit: cover !important;
+    border-radius: 18px !important;
+}
+/* ===== BEAUTIFICATION + ANIMATION ===== */
+
+/* 1. Hero ki pics halki halki hilengi - Float wali */
+.hero-img {
+    transition: transform 0.4s ease !important;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25) !important;
+}
+.hero-img:hover {
+    transform: scale(1.05) rotate(0deg) !important;
+    z-index: 2 !important;
+}
+
+.hero-float {
+    animation: floatBtn 2s ease-in-out infinite !important;
+}
+@keyframes floatBtn {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(-6px); }
+}
+
+/* 2. FOODUP wala h1 aate hi upar se aayega */
+.hero-left h1 {
+    animation: slideUp 0.8s ease both !important;
+}
+.hero-left .hero-tagline {
+    animation: slideUp 0.8s 0.2s ease both !important;
+}
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 3. Menu Cards - Mouse le jao to upar uthenge */
+.food-card, .menu-card, .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+.food-card:hover, .menu-card:hover, .card:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 15px 30px rgba(255,107,0,0.20) !important;
+}
+
+/* 4. Buttons pe chamak - Shine wali */
+.btn-site, .btn-wa, .deal-card button, .hero-btn {
+    position: relative !important;
+    overflow: hidden !important;
+    transition: transform 0.2s ease !important;
+}
+.btn-site:active, .btn-wa:active, .deal-card button:active {
+    transform: scale(0.95) !important;
+}
+
+/* 5. Big Deals ka card - Border chamkega */
+.deal-card {
+    transition: transform 0.3s ease !important;
+}
+.deal-card:hover {
+    transform: scale(1.02) !important;
+    border-color: #FF6B00 !important;
+}
+
+/* 6. Timer wala hissa - Pulse karega */
+.deal-timer {
+    animation: pulseGlow 1.8s ease-in-out infinite !important;
+}
+@keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255,107,0,0.4); }
+    50% { box-shadow: 0 0 0 8px rgba(255,107,0,0); }
+}
+
+/* 7. Search bar - Click karo to chamkega */
+.search-wrap input:focus {
+    border-color: #FF6B00 !important;
+    box-shadow: 0 0 0 3px rgba(255,107,0,0.20) !important;
+    outline: none !important;
+}
+
+/* 8. Cart bar neeche - Thora upar neeche */
+#bar {
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.15) !important;
+}
+/* ===== SAB DISHES KI ANIMATION - SIRF PASTE KARO ===== */
+
+/* Sab dishes ki pic ka base - sab pe lagega */
+.food-card img, .menu-card img, .card img {
+  transition: transform 0.5s ease, filter 0.5s ease !important;
+  display: block !important;
+}
+
+/* Mouse le jao to pic UPAR UTHEGI + halki bari hogi - SAB DISHES PE */
+.food-card:hover img, .menu-card:hover img, .card:hover img {
+  transform: translateY(-12px) scale(1.08) rotate(-1deg) !important;
+  filter: drop-shadow(0 15px 15px rgba(0,0,0,0.25)) !important;
+}
+
+/* Card bhi upar uthega */
+.food-card, .menu-card, .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+  overflow: hidden !important;
+}
+.food-card:hover, .menu-card:hover, .card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 15px 30px rgba(255,107,0,0.25) !important;
+}
+
+/* PIZZA - Slice jesa upar + thora terha */
+.food-card:hover img[src*="pizza"], .menu-card:hover img[src*="pizza"] {
+  transform: translateY(-18px) rotate(5deg) scale(1.10) !important;
+}
+
+/* BURGER - Upar uthega + thora left */
+.food-card:hover img[src*="burger"], .menu-card:hover img[src*="burger"] {
+  transform: translateY(-16px) rotate(-4deg) scale(1.10) !important;
+}
+
+/* FRIES - Upar uchlegi */
+.food-card:hover img[src*="fries"], .menu-card:hover img[src*="fries"] {
+  transform: translateY(-20px) rotate(3deg) scale(1.12) !important;
+}
+
+/* WINGS - Bounce karegi */
+.food-card:hover img[src*="wing"], .menu-card:hover img[src*="wing"] {
+  animation: wingBounce 0.5s ease infinite alternate !important;
+}
+@keyframes wingBounce {
+  from { transform: translateY(-14px) rotate(-5deg); }
+  to { transform: translateY(-20px) rotate(5deg); }
+}
+
+/* WRAP / SHAWARMA - Side pe khulega */
+.food-card:hover img[src*="wrap"], .menu-card:hover img[src*="wrap"],
+.food-card:hover img[src*="shawarma"], .menu-card:hover img[src*="shawarma"] {
+  transform: translateX(8px) rotate(6deg) scale(1.08) !important;
+}
+
+/* Cheese wala effect - Pizza / Burger pe cheese khichega */
+.food-card, .menu-card {
+  position: relative !important;
+}
+.food-card::after, .menu-card::after {
+  content: "";
+  position: absolute;
+  left: 50%; top: 45%;
+  width: 5px; height: 0;
+  background: #FFD93D;
+  border-radius: 5px;
+  transition: height 0.5s ease !important;
+  z-index: 2;
+}
+.food-card:hover::after, .menu-card:hover::after {
+  height: 28px !important;
+}
+
+/* Button dabao to andar jaye - Order safe rahega */
+.food-card button, .menu-card button {
+  position: relative !important;
+  z-index: 5 !important;
+}
+/* ===== HERO STYLE FIX - THEME WAHI, STYLE SAHI ===== */
+
+.top {
+  padding: 0 !important;
+  background: #0F0F0F !important;
+}
+
+.hero-split {
+  padding: 40px 30px !important;
+  gap: 35px !important;
+  align-items: center !important;
+  max-width: 1150px !important;
+}
+
+/* Left side - thora upar karo, khaali jagah khatam */
+.hero-left {
+  padding-bottom: 10px !important;
+}
+.hero-left h1 {
+  font-size: 82px !important;
+  letter-spacing: 1px !important;
+  margin: 10px 0 !important;
+}
+.hero-left h1 span {
+  color: #FF4D2E !important;
+}
+.hero-left .hero-tagline {
+  background: #FF4D2E !important;
+  padding: 11px 22px !important;
+  font-size: 15px !important;
+}
+
+/* Pills - thore saaf */
+.hero-pills span {
+  background: rgba(255,255,255,0.08) !important;
+  padding: 8px 14px !important;
+}
+
+.hero-btn {
+  padding: 13px 26px !important;
+  margin-top: 20px !important;
+}
+
+/* Right side - Pics ka gap khatam, sab barabar */
+.hero-right {
+  gap: 10px !important;
+  padding: 0 !important;
+}
+.hero-img {
+  height: 185px !important;
+  border-radius: 16px !important;
+  border: 2px solid rgba(255,255,255,0.10) !important;
+  transform: none !important;
+  object-fit: cover !important;
+}
+
+/* 20% OFF - Ab pics ke beech me nahi, neeche saaf */
+.hero-float {
+  bottom: -14px !important;
+  padding: 9px 18px !important;
+  font-size: 13px !important;
+  background: #FF6B00 !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5) !important;
+}
+
+/* Neeche wali Nav - Kati hui na lage */
+.nav {
+  padding: 12px 10px !important;
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #EEEEEE !important;
+}
+/* ===== NEW HERO - WHITE + ORANGE + BLACK ===== */
+
+.top-nav {
+  background: #0F0F0F !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 14px 28px !important;
+}
+.logo {
+  color: #FFFFFF !important;
+  font-size: 30px !important;
+  font-weight: 900 !important;
+  letter-spacing: 1px !important;
+}
+.logo span { color: #FF6B00 !important; }
+
+.top-links { display: flex !important; gap: 28px !important; }
+.top-links a {
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+  font-size: 15px !important;
+  padding: 7px 16px !important;
+  border-radius: 50px !important;
+}
+.top-links a.active {
+  background: #FF6B00 !important;
+  color: #FFFFFF !important;
+}
+.top-order {
+  background: #FF6B00 !important;
+  color: #FFFFFF !important;
+  padding: 10px 20px !important;
+  border-radius: 10px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+
+.top {
+  background: #0F0F0F !important;
+  padding: 0 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  border-bottom: none !important;
+}
+.hero-split {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 40px 28px 70px !important;
+}
+.hero-left { flex: 1 !important; }
+.hero-small {
+  color: #FFFFFF !important;
+  font-size: 26px !important;
+  font-style: italic !important;
+  margin: 0 !important;
+}
+.hero-left h1 {
+  color: #FFFFFF !important;
+  font-size: 68px !important;
+  line-height: 1.05 !important;
+  font-weight: 900 !important;
+  margin: 8px 0 20px !important;
+}
+.hero-left h1 span {
+  color: #FF6B00 !important;
+  text-decoration: underline !important;
+  text-decoration-color: #FF6B00 !important;
+  text-decoration-thickness: 6px !important;
+  text-underline-offset: 10px !important;
+}
+.hero-info {
+  display: flex !important;
+  gap: 22px !important;
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+  font-size: 15px !important;
+}
+.hero-btns { display: flex !important; gap: 14px !important; margin-top: 24px !important; }
+.hero-btn {
+  background: #FF6B00 !important;
+  color: #FFFFFF !important;
+  padding: 13px 26px !important;
+  border-radius: 50px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+.hero-btn2 {
+  background: transparent !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid #FFFFFF !important;
+  padding: 13px 24px !important;
+  border-radius: 50px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+.hero-right {
+  flex: 1.1 !important;
+  position: relative !important;
+  display: block !important;
+}
+.hero-main-img {
+  width: 100% !important;
+  height: 360px !important;
+  object-fit: cover !important;
+  border-radius: 20px !important;
+  transform: none !important;
+}
+.hero-float {
+  position: absolute !important;
+  bottom: 18px !important;
+  left: 18px !important;
+  transform: none !important;
+  background: #FF6B00 !important;
+  color: #FFFFFF !important;
+  padding: 9px 16px !important;
+  border-radius: 50px !important;
+  font-weight: 800 !important;
+  font-size: 13px !important;
+}
+
+/* Neeche Orange Curve */
+.hero-curve {
+  height: 26px !important;
+  background: #FF6B00 !important;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0 !important;
+  margin-top: -20px !important;
+}
+
+/* Category Strip - White */
+.cat-strip {
+  background: #FFFFFF !important;
+  display: flex !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px 28px !important;
+  padding: 14px 10px !important;
+  font-weight: 700 !important;
+  color: #111111 !important;
+  border-bottom: 1px solid #EEEEEE !important;
+}
+
+@media (max-width: 750px) {
+  .top-links { display: none !important; }
+  .hero-split { flex-direction: column !important; text-align: center !important; }
+  .hero-left h1 { font-size: 42px !important; }
+  .hero-info, .hero-btns { justify-content: center !important; }
+  .hero-main-img { height: 240px !important; }
+}
+/* ===== HERO - ORANGE + WHITE + BLACK - JESA TUMNE BHEJA ===== */
+
+.top-nav {
+  background: #0A0A0A !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 14px 28px !important;
+}
+.logo {
+  color: #FFFFFF !important;
+  font-size: 32px !important;
+  font-weight: 900 !important;
+  letter-spacing: 1px !important;
+}
+.logo span { color: #FF6B00 !important; }
+.top-links { display: flex !important; gap: 26px !important; align-items: center !important; }
+.top-links a {
+  color: #FFFFFF !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+  font-size: 15px !important;
+  padding: 8px 16px !important;
+  border-radius: 50px !important;
+}
+.top-links a.active { background: #FF6B00 !important; color: #FFFFFF !important; }
+.top-order {
+  background: #FF6B00 !important;
+  color: #FFFFFF !important;
+  padding: 11px 20px !important;
+  border-radius: 12px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+
+.top {
+  background: #0A0A0A !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border-bottom: 5px solid #FF6B00 !important;
+}
+.hero-split {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 50px 28px 55px !important;
+}
+.hero-left { flex: 1 !important; }
+.hero-small {
+  color: #FFFFFF !important;
+  font-size: 24px !important;
+  font-style: italic !important;
+  margin: 0 !important;
+}
+.hero-left h1 {
+  color: #FFFFFF !important;
+  font-size: 66px !important;
+  line-height: 1.05 !important;
+  font-weight: 900 !important;
+  margin: 8px 0 22px !important;
+}
+.hero-left h1 span {
+  color: #FF6B00 !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 6px !important;
+  text-underline-offset: 10px !important;
+}
+.hero-info {
+  display: flex !important;
+  gap: 22px !important;
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+}
+.hero-btns { display: flex !important; gap: 14px !important; margin-top: 26px !important; }
+.hero-btn {
+  background: #FF6B00 !important;
+  color: #FFFFFF !important;
+  padding: 13px 26px !important;
+  border-radius: 50px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+.hero-btn2 {
+  background: transparent !important;
+  color: #FFFFFF !important;
+  border: 1.5px solid #FFFFFF !important;
+  padding: 13px 24px !important;
+  border-radius: 50px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+.hero-right { flex: 1.2 !important; }
+.hero-main-img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: 380px !important;
+  object-fit: cover !important;
+  border-radius: 20px !important;
+}
+
+@media (max-width: 750px) {
+  .top-links { display: none !important; }
+  .hero-split { flex-direction: column !important; text-align: center !important; }
+  .hero-left h1 { font-size: 40px !important; }
+  .hero-info, .hero-btns { justify-content: center !important; }
+}
+/* ===== HERO - PIZZA + BURGER + FRIES + COOK ===== */
+
+.hero-right {
+  position: relative !important;
+  height: 360px !important;
+}
+.hero-main-img {
+  width: 100% !important;
+  height: 360px !important;
+  object-fit: cover !important;
+  border-radius: 20px !important;
+}
+.hero-small-img {
+  position: absolute !important;
+  width: 130px !important;
+  height: 130px !important;
+  object-fit: cover !important;
+  border-radius: 16px !important;
+  border: 4px solid #FFFFFF !important;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4) !important;
+}
+.img-burger {
+  top: -15px !important;
+  right: -10px !important;
+  transform: rotate(6deg) !important;
+}
+.img-fries {
+  bottom: 30px !important;
+  right: -10px !important;
+  transform: rotate(-5deg) !important;
+}
+.hero-cook {
+  position: absolute !important;
+  left: -15px !important;
+  bottom: 25px !important;
+  width: 95px !important;
+  height: 95px !important;
+  object-fit: cover !important;
+  border-radius: 50% !important;
+  border: 4px solid #FF6B00 !important;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4) !important;
+}
+.hero-float {
+  position: absolute !important;
+  bottom: 10px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  background: #FF6B00 !important;
+  color: #FFFFFF !important;
+  padding: 9px 16px !important;
+  border-radius: 50px !important;
+  font-weight: 800 !important;
+  white-space: nowrap !important;
+}
+/* ===== HERO PICS STYLE - JESA TUMNE BHEJA THA ===== */
+
+.hero-right {
+  position: relative !important;
+  height: 380px !important;
+  flex: 1.2 !important;
+}
+.hero-main-img {
+  width: 100% !important;
+  height: 380px !important;
+  object-fit: cover !important;
+  border-radius: 22px !important;
+  border: 3px solid rgba(255,255,255,0.15) !important;
+}
+
+/* Upar wali chhoti pics */
+.hero-over {
+  position: absolute !important;
+  object-fit: cover !important;
+  border: 4px solid #FFFFFF !important;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5) !important;
+}
+
+/* Burger - Upar Right */
+.burger-over {
+  top: -12px !important;
+  right: -8px !important;
+  width: 170px !important;
+  height: 125px !important;
+  border-radius: 16px !important;
+  transform: rotate(4deg) !important;
+}
+
+/* Fries - Neeche Right */
+.fries-over {
+  bottom: 18px !important;
+  right: -8px !important;
+  width: 155px !important;
+  height: 115px !important;
+  border-radius: 16px !important;
+  transform: rotate(-4deg) !important;
+}
+
+/* Bottle Drink - Neeche Left, lambi wali */
+.drink-over {
+  bottom: 18px !important;
+  left: 12px !important;
+  width: 95px !important;
+  height: 155px !important;
+  border-radius: 14px !important;
+  transform: rotate(-3deg) !important;
+  border-color: #FF6B00 !important;
+}
+/* ===== FIX - UPAR WALI HATAO, NEECHE WALI RAKHO ===== */
+
+/* Upar wali kharab line - HATA DO */
+.cat-strip {
+  display: none !important;
+}
+
+/* Neeche wali sahi line - WAPAS LAO + SAAF KARO */
+.nav {
+  display: flex !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  padding: 12px 10px !important;
+  background: #FFFFFF !important;
+  border-bottom: 1px solid #EEEEEE !important;
+}
+
+.nav a, .nav button, .nav span {
+  color: #111111 !important;
+  background: #F5F5F5 !important;
+  padding: 8px 16px !important;
+  border-radius: 50px !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  text-decoration: none !important;
+  border: none !important;
+}
+
+.nav a.active, .nav button.active, .nav .active {
+  background: #FF6B00 !important;
+  color: #FFFFFF !important;
+}
+/* FOODUP WHITE ORANGE BLACK DESIGN */
+
+.foodup-hero {
+  min-height: 540px;
+  padding: 55px 5%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.hero-left {
+  flex: 1;
+  max-width: 540px;
+}
+
+.welcome-tag {
+  display: inline-block;
+  background: #fff0e9;
+  color: #f15a24;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.hero-left h1 {
+  color: #111111;
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: 1.1;
+  margin: 22px 0 10px;
+  font-weight: 900;
+}
+
+.hero-left h2 {
+  font-size: 35px;
+  color: #111111;
+  margin: 12px 0;
+}
+
+.hero-left h2 span {
+  color: #f15a24;
+}
+
+.hero-left p {
+  color: #555555;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 450px;
+}
+
+.hero-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 25px 0;
+  color: #222222;
+  font-weight: 700;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 16px 27px;
+  border-radius: 35px;
+  text-decoration: none;
+  font-weight: 800;
+  transition: 0.3s;
+}
+
+.primary-btn {
+  background: #f15a24;
+  color: white;
+}
+
+.secondary-btn {
+  background: white;
+  color: #111111;
+  border: 2px solid #111111;
+}
+
+.primary-btn:hover {
+  background: #111111;
+  transform: translateY(-3px);
+}
+
+.secondary-btn:hover {
+  background: #111111;
+  color: white;
+}
+
+.hero-right {
+  flex: 1;
+  max-width: 620px;
+  height: 420px;
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.hero-right img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.hero-right img:hover {
+  transform: scale(1.04);
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+  .foodup-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-left {
+    max-width: 100%;
+  }
+
+  .hero-left h1 {
+    font-size: 42px;
+  }
+
+  .hero-left h2 {
+    font-size: 28px;
+  }
+
+  .hero-details,
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-right {
+    width: 100%;
+    height: 280px;
+  }
+}
+/* FOODUP PROFESSIONAL WHITE THEME */
+
+.foodup-main-hero {
+  background: #ffffff;
+  color: #151515;
+  min-height: 570px;
+  padding: 65px 5%;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 45px;
+  box-sizing: border-box;
+}
+
+.foodup-main-content {
+  max-width: 550px;
+}
+
+.foodup-welcome {
+  display: inline-block;
+  background: #fff0e9;
+  color: #f15a24;
+  padding: 11px 20px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.foodup-main-content h1 {
+  font-size: clamp(42px, 5vw, 65px);
+  font-weight: 900;
+  line-height: 1.12;
+  color: #151515;
+  margin: 25px 0 20px;
+}
+
+.foodup-main-content h1 span {
+  display: block;
+  color: #f15a24;
+}
+
+.foodup-main-content p {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 460px;
+}
+
+.foodup-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.foodup-features span {
+  background: #f6f6f6;
+  padding: 11px 14px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #222;
+}
+
+.foodup-main-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 28px 0;
+}
+
+.foodup-order-button,
+.foodup-deals-button {
+  text-decoration: none;
+  padding: 16px 25px;
+  border-radius: 12px;
+  font-weight: 800;
+  transition: 0.3s;
+}
+
+.foodup-order-button {
+  background: #f15a24;
+  color: white;
+}
+
+.foodup-deals-button {
+  border: 2px solid #151515;
+  color: #151515;
+}
+
+.foodup-order-button:hover {
+  background: #151515;
+}
+
+.foodup-deals-button:hover {
+  background: #151515;
+  color: white;
+}
+
+.foodup-location {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #555;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* FOOD IMAGE GALLERY */
+
+.foodup-food-gallery {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  grid-template-rows: 190px 190px;
+  gap: 17px;
+}
+
+.foodup-food-photo {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #f2f2f2;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+}
+
+.foodup-photo-large {
+  grid-row: span 2;
+}
+
+.foodup-food-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.foodup-food-photo:hover img {
+  transform: scale(1.07);
+}
+
+.foodup-food-photo span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 18px 12px;
+  color: white;
+  font-weight: 800;
+  font-size: 16px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 850px) {
+  .foodup-main-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .foodup-main-content {
+    max-width: 100%;
+  }
+
+  .foodup-main-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .foodup-features,
+  .foodup-main-buttons,
+  .foodup-location {
+    justify-content: center;
+  }
+
+  .foodup-food-gallery {
+    grid-template-rows: 170px 170px;
+  }
+}
+
+@media(max-width: 480px) {
+  .foodup-food-gallery {
+    gap: 10px;
+    grid-template-rows: 145px 145px;
+  }
+
+  .foodup-main-content h1 {
+    font-size: 39px;
+  }
+}
+/* ===== FOODUP BIG DEALS PROFESSIONAL DESIGN ===== */
+
+.deals-section {
+  background: #fff !important;
+  border: none !important;
+  border-radius: 18px !important;
+  padding: 35px 20px !important;
+  margin: 30px 0 !important;
+}
+
+.deals-header {
+  text-align: center;
+}
+
+.deals-tag {
+  background: #fff0e6 !important;
+  color: #f36b21 !important;
+  padding: 8px 16px !important;
+  border-radius: 30px !important;
+  font-weight: 800 !important;
+}
+
+.deals-section h2 {
+  color: #171717 !important;
+  font-size: 30px !important;
+  font-weight: 900 !important;
+}
+
+.deals-sub {
+  color: #777 !important;
+}
+
+/* Hide countdown timer */
+.deal-timer {
+  display: none !important;
+}
+
+.deal-tabs {
+  display: flex !important;
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+  gap: 10px !important;
+  margin: 22px 0 28px !important;
+}
+
+.deal-tab {
+  background: #f4f4f4 !important;
+  color: #222 !important;
+  border: 1px solid #e5e5e5 !important;
+  border-radius: 30px !important;
+  padding: 10px 20px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+.deal-tab.active {
+  background: #f36b21 !important;
+  color: white !important;
+  border-color: #f36b21 !important;
+}
+
+/* Cards */
+#dealsBox {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 22px !important;
+}
+
+.deal-card {
+  background: #fff !important;
+  border: 1px solid #ededed !important;
+  border-radius: 17px !important;
+  overflow: hidden !important;
+  box-shadow: 0 5px 18px rgba(0,0,0,.07) !important;
+  transition: .25s ease !important;
+}
+
+.deal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,.12) !important;
+}
+
+.deal-image {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  background: #f5f5f5;
+}
+
+.deal-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.deal-content {
+  padding: 18px !important;
+}
+
+.deal-cat-pill {
+  display: inline-block;
+  background: #fff0e6 !important;
+  color: #f36b21 !important;
+  border-radius: 5px !important;
+  padding: 6px 11px !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+}
+
+.deal-card h3 {
+  color: #171717 !important;
+  font-size: 21px !important;
+  font-weight: 800 !important;
+  margin: 12px 0 !important;
+  padding: 0 !important;
+}
+
+.deal-items-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 12px 0 20px !important;
+}
+
+.deal-items-list li {
+  color: #555 !important;
+  font-size: 14px !important;
+  margin: 9px 0 !important;
+}
+
+.deal-items-list li span {
+  color: #f36b21 !important;
+  font-weight: 900;
+  margin-right: 5px;
+}
+
+.deal-footer {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 8px !important;
+  border-top: 1px solid #eee !important;
+  padding: 16px 0 0 !important;
+}
+
+.deal-price small {
+  display: block;
+  color: #777;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.deal-price strong {
+  color: #f36b21 !important;
+  font-size: 21px !important;
+  font-weight: 900 !important;
+}
+
+.deal-card button {
+  background: #171717 !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 11px 14px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+}
+
+.deal-card button:hover {
+  background: #f36b21 !important;
+}
+
+@media(max-width: 850px) {
+  #dealsBox {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media(max-width: 560px) {
+  #dealsBox {
+    grid-template-columns: 1fr !important;
+  }
+
+  .deals-section {
+    padding: 25px 12px !important;
+  }
+
+  .deals-section h2 {
+    font-size: 24px !important;
+  }
+
+  .deal-image {
+    height: 210px;
+  }
+}/* ===== BIG DEALS - PHOTO JESI STYLE - WHITE + BLACK + ORANGE ===== */
+
+#dealsBox {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 20px !important;
+}
+
+.deal-card {
+  background: #FFFFFF !important;
+  border: 1px solid #EEEEEE !important;
+  border-radius: 18px !important;
+  padding: 0 0 18px 0 !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06) !important;
+  text-align: center !important;
+}
+
+.deal-card img {
+  width: 100% !important;
+  height: 180px !important;
+  object-fit: cover !important;
+  border-radius: 0 !important;
+}
+
+/* Category pill - halki si */
+.deal-badge-row {
+  display: flex !important;
+  justify-content: center !important;
+  padding: 14px 0 0 !important;
+}
+.deal-cat-pill {
+  background: #FFF0E0 !important;
+  color: #FF6B00 !important;
+  padding: 5px 12px !important;
+  border-radius: 50px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+}
+
+/* Title - BLACK - Photo jesa */
+.deal-card h3 {
+  color: #111111 !important;
+  font-size: 20px !important;
+  font-weight: 800 !important;
+  margin: 12px 0 8px !important;
+  padding: 0 15px !important;
+  text-align: center !important;
+}
+
+/* Items - BLACK / GREY */
+.deal-items-list {
+  list-style: none !important;
+  padding: 0 18px !important;
+  margin: 0 0 12px !important;
+  text-align: center !important;
+}
+.deal-items-list li {
+  color: #555555 !important;
+  font-size: 14px !important;
+  margin-bottom: 4px !important;
+}
+
+/* Footer - Photo jesa - Price upar, Button neeche */
+.deal-footer {
+  display: block !important;
+  padding: 0 18px !important;
+  border: none !important;
+  text-align: center !important;
+}
+
+/* Price - BLACK - Bara */
+.new-price {
+  color: #111111 !important;
+  font-size: 24px !important;
+  font-weight: 900 !important;
+  display: block !important;
+  margin-bottom: 14px !important;
+}
+
+/* Button - ORANGE - Poora lamba - Photo jesa */
+.deal-card button {
+  background: #FF6B00 !important;
+  color: #FFFFFF !important;
+  width: 100% !important;
+  padding: 14px !important;
+  border-radius: 12px !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  border: none !important;
+  cursor: pointer !important;
+}
+.deal-card button:hover {
+  background: #E65C00 !important;
+}
+
+@media (max-width: 750px) {
+  #dealsBox { grid-template-columns: 1fr !important; }
+}
